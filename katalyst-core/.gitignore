@@ -1,0 +1,9 @@
+.logs/
+poetry.lock
+cache/
+/*.stl
+/*.step
+.notes/
+.env
+__pycache__/
+katalyst_core.egg-info/
